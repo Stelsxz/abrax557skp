@@ -34,6 +34,9 @@ http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2110/index.m3u8
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2030/index.m3u8
 #EXTINF:-1 group-title="Новостные",РБК FHD
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2404/index.m3u8
+#EXTINF:-1 tvg-id="1409" tvg-logo="http://epg.cdntv.online/img/1409.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Новостные", Соловьёв LIVE
+#EXTGRP:Новостные
+http://vipl.one/high/njewd3cpb8/1409.m3u8
 #EXTINF:-1  group-title="2.НОВОСТИ 🌐"  tvg-id="360-news" ,360.RU НОВОСТИ FD
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v3a1/mono.m3u8
 #EXTINF:-1  group-title="2.НОВОСТИ 🌐"  tvg-id="izvestia" ,ИЗВЕСТИЯᴴᴰ
