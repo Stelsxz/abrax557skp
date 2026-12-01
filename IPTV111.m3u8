@@ -22,6 +22,9 @@ http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/9098/index.m3u8
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/9211/index.m3u8
 #EXTINF:-1 group-title="Общие",ТНТ HD Orig
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/7251/index.m3u8
+#EXTINF:-1,ТНТ4 HD
+#EXTGRP:Разное 
+http://s.only4.tv/6465/index.m3u8?token=E1rsoUTXjB
 #EXTINF:-1 group-title="Общие",Настоящее время
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/986/index.m3u8
 #EXTINF:-1 group-title="Общие",RTVi
