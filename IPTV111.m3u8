@@ -60,6 +60,12 @@ http://s.only4.tv/7707/index.m3u8?token=E1rsoUTXjB
 #EXTINF:-1,Z! Science HD
 #EXTGRP:Познавательные 
 http://s.only4.tv/8248/index.m3u8?token=E1rsoUTXjB
+#EXTINF:-1,History 2 HD
+#EXTGRP:Познавательные 
+http://s.only4.tv/0205/index.m3u8?token=E1rsoUTXjB
+#EXTINF:-1,National Geographic HD
+#EXTGRP:Познавательные 
+http://s.only4.tv/0203/index.m3u8?token=E1rsoUTXjB
 #EXTINF:-1,Yosso TV Забавное
 #EXTGRP:Кино 
 http://s.only4.tv/7223/index.m3u8?token=E1rsoUTXjB
