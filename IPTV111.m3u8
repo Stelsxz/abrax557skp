@@ -32,8 +32,9 @@ http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2147/index.m3u8
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2110/index.m3u8
 #EXTINF:-1 group-title="Общие",Дождь
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2030/index.m3u8
-#EXTINF:-1 group-title="Новостные",РБК FHD
-http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2404/index.m3u8
+#EXTINF:-1,РБК HD
+#EXTGRP:RU Новости
+https://hcavoli6yevj.plinks-s-pro.cc/1316/index.m3u8?token=wbYoDisr7JB5wgWD
 #EXTINF:-1 tvg-id="1409" tvg-logo="http://epg.cdntv.online/img/1409.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Новостные", Соловьёв LIVE
 #EXTGRP:Новостные
 http://vipl.one/high/njewd3cpb8/1409.m3u8
