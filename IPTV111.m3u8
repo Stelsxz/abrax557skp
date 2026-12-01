@@ -47,6 +47,12 @@ http://vipl.one/high/njewd3cpb8/1409.m3u8
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v3a1/mono.m3u8
 #EXTINF:-1  group-title="2.НОВОСТИ 🌐"  tvg-id="izvestia" ,ИЗВЕСТИЯᴴᴰ
 https://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
+#EXTINF:-1,Eспресо TV
+#EXTGRP:UA Украина
+https://hcavoli6yevj.plinks-s-pro.cc/154/index.m3u8?token=wbYoDisr7JB5wgWD
+#EXTINF:-1,Прямий HD
+#EXTGRP:UA Украина
+https://hcavoli6yevj.plinks-s-pro.cc/199/index.m3u8?token=wbYoDisr7JB5wgWD
 #EXTINF:-1,Yosso TV Science
 #EXTGRP:Познавательные 
 http://s.only4.tv/9249/index.m3u8?token=E1rsoUTXjB
