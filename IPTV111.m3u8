@@ -31,6 +31,8 @@ http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2147/index.m3u8
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2110/index.m3u8
 #EXTINF:-1 group-title="Общие",Дождь
 http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2030/index.m3u8
+#EXTINF:-1 group-title="Новостные",РБК FHD
+http://as7qpcbm.megogo.xyz/iptv/6GR5GF8VM4K5NC/2404/index.m3u8
 #EXTINF:-1  group-title="2.НОВОСТИ 🌐"  tvg-id="360-news" ,360.RU НОВОСТИ FD
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v3a1/mono.m3u8
 #EXTINF:-1  group-title="2.НОВОСТИ 🌐"  tvg-id="izvestia" ,ИЗВЕСТИЯᴴᴰ
